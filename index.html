@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Chatbot</title>
+  <style>
+    #chatbox {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 320px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+    #chat-header {
+      background: #007BFF;
+      color: #fff;
+      padding: 10px;
+      font-weight: bold;
+      text-align: center;
+    }
+    #chat-messages {
+      height: 250px;
+      padding: 10px;
+      overflow-y: auto;
+      border-bottom: 1px solid #ddd;
+    }
+    #chat-messages p {
+      margin: 8px 0;
+      padding: 8px;
+      border-radius: 8px;
+    }
+    .user { background: #007BFF; color: white; text-align: right; }
+    .bot { background: #f1f1f1; color: black; text-align: left; }
+    #chat-form {
+      display: flex;
+    }
+    #chat-form input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+    }
+    #chat-form button {
+      background: #007BFF;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- الشات بوت -->
+  <div id="chatbox">
+    <div id="chat-header">💬 Chat with AI</div>
+    <div id="chat-messages"></div>
+    <form id="chat-form">
+      <input type="text" id="message" placeholder="اكتب رسالتك..." required>
+      <button type="submit">إرسال</button>
+    </form>
+  </div>
+
+
+</body>
+</html>
